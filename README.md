@@ -22,12 +22,14 @@
 ## 🛠️ Languages & Frameworks
 
 ![Python](https://img.shields.io/badge/Code-Python-informational?style=flat&logo=python&logoColor=white&color=2bbc8a)
+![MySQL](https://img.shields.io/badge/Code-MySQL-informational?style=flat&logo=mysql&logoColor=white&color=2bbc8a)
 ![Java](https://img.shields.io/badge/Code-Java-informational?style=flat&logo=openjdk&logoColor=white&color=2bbc8a)
-![LangChain](https://img.shields.io/badge/AI-LangChain-informational?style=flat&logo=langchain&logoColor=white&color=2bbc8a)
 ![Docker](https://img.shields.io/badge/Tools-Docker-informational?style=flat&logo=docker&logoColor=white&color=2bbc8a)
+![PyTorch](https://img.shields.io/badge/Tools-PyTorch-informational?style=flat&logo=pytorch&logoColor=white&color=2bbc8a)
+![scikit-learn](https://img.shields.io/badge/Tools-scikit--learn-informational?style=flat&logo=scikit-learn&logoColor=white&color=2bbc8a)
+![NumPy](https://img.shields.io/badge/Tools-NumPy-informational?style=flat&logo=numpy&logoColor=white&color=2bbc8a)
+![Pandas](https://img.shields.io/badge/Tools-Pandas-informational?style=flat&logo=pandas&logoColor=white&color=2bbc8a)
 ![MongoDB](https://img.shields.io/badge/Data-MongoDB-informational?style=flat&logo=mongodb&logoColor=white&color=2bbc8a)
-![Snowflake](https://img.shields.io/badge/Data-Snowflake-informational?style=flat&logo=snowflake&logoColor=white&color=2bbc8a)
-![Git](https://img.shields.io/badge/Tools-Git-informational?style=flat&logo=git&logoColor=white&color=2bbc8a)
 
 ## 📈 GitHub Stats
 
