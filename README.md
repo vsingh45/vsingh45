@@ -1,16 +1,37 @@
-## Hi there 👋
-
 <!--
-**vsingh45/vsingh45** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+  ┌─────────────────────────────────────────────────────────────────┐
+  │  HOW TO USE                                                      │
+  │  1. Create a PUBLIC repo named EXACTLY: vsingh45                 │
+  │  2. Add this file as README.md, commit. Done.                   │
+  │  Only optional tweak left: add your email (or delete that badge).│
+  └─────────────────────────────────────────────────────────────────┘
 -->
+
+## 👋 Hello, folks; I'm Vivek!
+
+**Lead Software Engineer @ Cisco** — I design and ship production-grade **agentic AI & RAG** systems with a focus on compute-optimized inference, cost-efficient orchestration, and the clean ETL pipelines that keep agents grounded. Big on distributed data engineering, semantic data modeling, and large-scale migrations across modern CI/CD & DevOps. 🐍☕
+
+📍 McKinney, Texas · 🎓 Arizona State University
+
+## 📫 Reach me out!
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vivek-kumar-singh-a8930376/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/vsingh45)
+[![E-mail](https://img.shields.io/badge/E--mail-1A73E8?style=flat&logo=gmail&logoColor=white)](mailto:[[YOU@EMAIL.COM]])
+
+## 🛠️ Languages & Frameworks
+
+![Python](https://img.shields.io/badge/Code-Python-informational?style=flat&logo=python&logoColor=white&color=2bbc8a)
+![Java](https://img.shields.io/badge/Code-Java-informational?style=flat&logo=openjdk&logoColor=white&color=2bbc8a)
+![LangChain](https://img.shields.io/badge/AI-LangChain-informational?style=flat&logo=langchain&logoColor=white&color=2bbc8a)
+![Docker](https://img.shields.io/badge/Tools-Docker-informational?style=flat&logo=docker&logoColor=white&color=2bbc8a)
+![MongoDB](https://img.shields.io/badge/Data-MongoDB-informational?style=flat&logo=mongodb&logoColor=white&color=2bbc8a)
+![Snowflake](https://img.shields.io/badge/Data-Snowflake-informational?style=flat&logo=snowflake&logoColor=white&color=2bbc8a)
+![Git](https://img.shields.io/badge/Tools-Git-informational?style=flat&logo=git&logoColor=white&color=2bbc8a)
+
+## 📈 GitHub Stats
+
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=vsingh45&show_icons=true&count_private=true&hide_border=true&include_all_commits=true&custom_title=My%20GitHub%20Statistics&theme=react" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vsingh45&layout=compact&hide_border=true&custom_title=My%20Programming%20Languages&theme=react" />
+</p>
