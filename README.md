@@ -30,10 +30,3 @@
 ![NumPy](https://img.shields.io/badge/Tools-NumPy-informational?style=flat&logo=numpy&logoColor=white&color=2bbc8a)
 ![Pandas](https://img.shields.io/badge/Tools-Pandas-informational?style=flat&logo=pandas&logoColor=white&color=2bbc8a)
 ![MongoDB](https://img.shields.io/badge/Data-MongoDB-informational?style=flat&logo=mongodb&logoColor=white&color=2bbc8a)
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=vsingh45&show_icons=true&count_private=true&hide_border=true&include_all_commits=true&custom_title=My%20GitHub%20Statistics&theme=react" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vsingh45&layout=compact&hide_border=true&custom_title=My%20Programming%20Languages&theme=react" />
-</p>
